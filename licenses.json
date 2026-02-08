@@ -6,5 +6,13 @@
     "email": "example@client.com",
     "active": true,
     "issuedAt": "2026-02-08T14:48:00.679Z"
+  },
+  {
+    "hash": "b84425ab480dbae796c5cd519f711a0b53a3458e1945781b7391d1b4e5120216",
+    "plan": "LIFETIME",
+    "expiresAt": "2036-02-06T15:30:53.566Z",
+    "email": "evangelistakimlester@gmail.com",
+    "active": true,
+    "issuedAt": "2026-02-08T15:30:53.567Z"
   }
 ]
